@@ -1,0 +1,55 @@
+Hybrid_ID,Hybrid_Name,Actual_Class,Actual_Label,Predicted_Class,Predicted_Label,Count
+hybrid_1,LR + RF,0,Not Suitable,0,Not Suitable,0
+hybrid_1,LR + RF,0,Not Suitable,1,Moderate,9749
+hybrid_1,LR + RF,0,Not Suitable,2,Suitable,38
+hybrid_1,LR + RF,1,Moderate,0,Not Suitable,0
+hybrid_1,LR + RF,1,Moderate,1,Moderate,150241
+hybrid_1,LR + RF,1,Moderate,2,Suitable,26737
+hybrid_1,LR + RF,2,Suitable,0,Not Suitable,0
+hybrid_1,LR + RF,2,Suitable,1,Moderate,4336
+hybrid_1,LR + RF,2,Suitable,2,Suitable,404688
+hybrid_2,RF + GBT,0,Not Suitable,0,Not Suitable,0
+hybrid_2,RF + GBT,0,Not Suitable,1,Moderate,9754
+hybrid_2,RF + GBT,0,Not Suitable,2,Suitable,33
+hybrid_2,RF + GBT,1,Moderate,0,Not Suitable,0
+hybrid_2,RF + GBT,1,Moderate,1,Moderate,150341
+hybrid_2,RF + GBT,1,Moderate,2,Suitable,26637
+hybrid_2,RF + GBT,2,Suitable,0,Not Suitable,0
+hybrid_2,RF + GBT,2,Suitable,1,Moderate,2871
+hybrid_2,RF + GBT,2,Suitable,2,Suitable,406153
+hybrid_3,DT + RF,0,Not Suitable,0,Not Suitable,823
+hybrid_3,DT + RF,0,Not Suitable,1,Moderate,8956
+hybrid_3,DT + RF,0,Not Suitable,2,Suitable,8
+hybrid_3,DT + RF,1,Moderate,0,Not Suitable,0
+hybrid_3,DT + RF,1,Moderate,1,Moderate,153510
+hybrid_3,DT + RF,1,Moderate,2,Suitable,23468
+hybrid_3,DT + RF,2,Suitable,0,Not Suitable,0
+hybrid_3,DT + RF,2,Suitable,1,Moderate,4587
+hybrid_3,DT + RF,2,Suitable,2,Suitable,404437
+hybrid_4,LR + GBT,0,Not Suitable,0,Not Suitable,0
+hybrid_4,LR + GBT,0,Not Suitable,1,Moderate,9610
+hybrid_4,LR + GBT,0,Not Suitable,2,Suitable,177
+hybrid_4,LR + GBT,1,Moderate,0,Not Suitable,0
+hybrid_4,LR + GBT,1,Moderate,1,Moderate,147705
+hybrid_4,LR + GBT,1,Moderate,2,Suitable,29273
+hybrid_4,LR + GBT,2,Suitable,0,Not Suitable,0
+hybrid_4,LR + GBT,2,Suitable,1,Moderate,6189
+hybrid_4,LR + GBT,2,Suitable,2,Suitable,402835
+hybrid_5,SVM + RF,0,Not Suitable,0,Not Suitable,0
+hybrid_5,SVM + RF,0,Not Suitable,1,Moderate,8258
+hybrid_5,SVM + RF,0,Not Suitable,2,Suitable,1529
+hybrid_5,SVM + RF,1,Moderate,0,Not Suitable,0
+hybrid_5,SVM + RF,1,Moderate,1,Moderate,131290
+hybrid_5,SVM + RF,1,Moderate,2,Suitable,45688
+hybrid_5,SVM + RF,2,Suitable,0,Not Suitable,0
+hybrid_5,SVM + RF,2,Suitable,1,Moderate,2874
+hybrid_5,SVM + RF,2,Suitable,2,Suitable,406150
+hybrid_6,LR + RF + GBT,0,Not Suitable,0,Not Suitable,0
+hybrid_6,LR + RF + GBT,0,Not Suitable,1,Moderate,9658
+hybrid_6,LR + RF + GBT,0,Not Suitable,2,Suitable,129
+hybrid_6,LR + RF + GBT,1,Moderate,0,Not Suitable,0
+hybrid_6,LR + RF + GBT,1,Moderate,1,Moderate,149123
+hybrid_6,LR + RF + GBT,1,Moderate,2,Suitable,27855
+hybrid_6,LR + RF + GBT,2,Suitable,0,Not Suitable,0
+hybrid_6,LR + RF + GBT,2,Suitable,1,Moderate,3579
+hybrid_6,LR + RF + GBT,2,Suitable,2,Suitable,405445

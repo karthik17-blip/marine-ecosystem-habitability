@@ -1,0 +1,2 @@
+Slowest_Job_ID,Slowest_Job_Name,Slowest_Job_Group,Slowest_Job_Time_Seconds,Slowest_Stage_ID,Slowest_Stage_Name,Slowest_Stage_Time_Seconds,Highest_Shuffle_Stage_ID,Highest_Shuffle_Stage_Read_MiB,Highest_Shuffle_Stage_Write_MiB,Historical_Memory_Spill_MiB,Historical_Disk_Spill_MiB
+21,first at /var/folders/t5/n7gdww355mq_ly14hxdrv2000000gn/T/ipykernel_5955/3556450412.py:149,STEP_9_CLEANING,47.29,37,first at /var/folders/t5/n7gdww355mq_ly14hxdrv2000000gn/T/ipykernel_5955/3556450412.py:149,47.289,4100,317.97620487213135,0.0009002685546875,0.0,0.0

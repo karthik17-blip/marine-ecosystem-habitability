@@ -1,0 +1,99 @@
+{
+    "features": [
+        "latitude",
+        "longitude",
+        "depth_m",
+        "ctd_temperature",
+        "ctd_salinity",
+        "ctd_oxygen",
+        "year",
+        "month",
+        "day_of_year"
+    ],
+    "class_order": [
+        0,
+        1,
+        2
+    ],
+    "class_names": {
+        "0": "Not Suitable",
+        "1": "Moderate",
+        "2": "Suitable"
+    },
+    "voting_method": "equal_weight_soft_voting",
+    "tie_breaking": "lowest_class_id",
+    "base_model_directory": "models/base_models",
+    "vector_assembler": "models/base_models/vector_assembler",
+    "probability_calibration_config": "models/probability_calibration_config.json",
+    "probability_calibrator_directory": "models/probability_calibrators",
+    "hybrids": {
+        "hybrid_1": {
+            "name": "LR + RF",
+            "components": [
+                "lr",
+                "rf"
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "hybrid_2": {
+            "name": "RF + GBT",
+            "components": [
+                "rf",
+                "gbt"
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "hybrid_3": {
+            "name": "DT + RF",
+            "components": [
+                "dt",
+                "rf"
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "hybrid_4": {
+            "name": "LR + GBT",
+            "components": [
+                "lr",
+                "gbt"
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "hybrid_5": {
+            "name": "SVM + RF",
+            "components": [
+                "svm",
+                "rf"
+            ],
+            "weights": [
+                0.5,
+                0.5
+            ]
+        },
+        "hybrid_6": {
+            "name": "LR + RF + GBT",
+            "components": [
+                "lr",
+                "rf",
+                "gbt"
+            ],
+            "weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+            ]
+        }
+    }
+}

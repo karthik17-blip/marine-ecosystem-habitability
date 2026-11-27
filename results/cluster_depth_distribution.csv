@@ -1,0 +1,23 @@
+cluster,depth_zone,count
+0,Deep,1704
+0,Intermediate,9594
+0,Surface,223
+0,Upper Ocean,5428
+1,Deep,53176
+1,Intermediate,9605
+1,Upper Ocean,66
+1,Very Deep,19441
+2,Deep,37157
+2,Intermediate,8966
+2,Surface,56
+2,Upper Ocean,1987
+2,Very Deep,6453
+3,Deep,15684
+3,Intermediate,649
+3,Surface,2
+3,Upper Ocean,1
+3,Very Deep,5960
+4,Deep,8538
+4,Intermediate,12098
+4,Surface,85
+4,Upper Ocean,2913

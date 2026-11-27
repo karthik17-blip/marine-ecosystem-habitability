@@ -1,0 +1,3 @@
+Condition,Records,Measured_Runs,Median_Cache_Preparation_Seconds,Median_Aggregation_Seconds,Aggregation_Std_Seconds,Peak_Aggregation_RSS_MiB,Peak_Preparation_RSS_MiB,Peak_Aggregation_RSS_GiB,Throughput_Records_Per_Second
+Cached,5760063,3,1.9697742919997836,0.4481299159997434,0.007968578158826574,3495.25,3492.953125,3.413330078125,12853556.065655073
+Uncached,5760063,3,0.0,0.4987961670012737,0.0642174758691332,3496.265625,,3.4143218994140625,11547929.557336176

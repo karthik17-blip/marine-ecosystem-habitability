@@ -1,0 +1,26 @@
+{
+    "features": [
+        "latitude",
+        "longitude",
+        "depth_m",
+        "ctd_temperature",
+        "ctd_salinity",
+        "ctd_oxygen",
+        "year",
+        "month",
+        "day_of_year"
+    ],
+    "classes": {
+        "0": "Not Suitable",
+        "1": "Moderate",
+        "2": "Suitable"
+    },
+    "class_weights": {
+        "1": 0.9187770612209637,
+        "0": 5.31115203636651,
+        "2": 0.9490120023002232
+    },
+    "random_seed": 42,
+    "training_period": "2020-2024",
+    "testing_period": "2025"
+}

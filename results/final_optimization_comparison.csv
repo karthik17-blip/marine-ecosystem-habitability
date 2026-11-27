@@ -1,0 +1,6 @@
+Optimization,Baseline,Optimized,Baseline_Time_Seconds,Optimized_Time_Seconds,Speedup,Time_Reduction_Percent
+Partition Optimization,2 partitions,4 partitions,0.7596527499990771,0.49324520799927996,1.5401117693173534,35.06964754621381
+Parquet Write,CSV,Parquet,2.4242,1.6759,1.4465063547944388,30.867915188515795
+Parquet Read,CSV,Parquet,4.8576,1.9042,2.550992542800126,60.79957180500659
+Parquet Read + Aggregation,CSV,Parquet,3.383,0.427,7.922716627634661,87.3780668046113
+Spark Caching,Uncached Parquet,Cached Parquet,0.4987961670012737,0.4481299159997434,1.1130615234390184,10.157706565014756

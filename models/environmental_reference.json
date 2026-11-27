@@ -1,0 +1,116 @@
+{
+    "method": "Depth-zone environmental anomaly reference",
+    "training_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+    ],
+    "training_records": 5163780,
+    "standard_deviation": "sample",
+    "depth_zones": [
+        {
+            "name": "Surface",
+            "maximum_depth_m": 10
+        },
+        {
+            "name": "Upper Ocean",
+            "maximum_depth_m": 200
+        },
+        {
+            "name": "Intermediate",
+            "maximum_depth_m": 1000
+        },
+        {
+            "name": "Deep",
+            "maximum_depth_m": 4000
+        },
+        {
+            "name": "Very Deep",
+            "maximum_depth_m": null
+        }
+    ],
+    "baselines": {
+        "Very Deep": {
+            "temperature": {
+                "mean": 1.452159327455891,
+                "std": 0.601282179108609
+            },
+            "salinity": {
+                "mean": 34.72260259450473,
+                "std": 0.07493892131618982
+            },
+            "oxygen": {
+                "mean": 187.54183221836743,
+                "std": 40.88197925705306
+            }
+        },
+        "Intermediate": {
+            "temperature": {
+                "mean": 6.603326591360449,
+                "std": 4.632898634247511
+            },
+            "salinity": {
+                "mean": 34.63349654093467,
+                "std": 0.5238549397593225
+            },
+            "oxygen": {
+                "mean": 159.84581592659364,
+                "std": 76.40524711594001
+            }
+        },
+        "Surface": {
+            "temperature": {
+                "mean": 15.536899436781123,
+                "std": 9.836882524006672
+            },
+            "salinity": {
+                "mean": 34.507143704083035,
+                "std": 1.3969720411743998
+            },
+            "oxygen": {
+                "mean": 253.5243799058507,
+                "std": 54.77097188090802
+            }
+        },
+        "Upper Ocean": {
+            "temperature": {
+                "mean": 11.816975362884616,
+                "std": 9.017975453325379
+            },
+            "salinity": {
+                "mean": 34.70638646297066,
+                "std": 1.0454131653951908
+            },
+            "oxygen": {
+                "mean": 245.17087414767957,
+                "std": 54.53086490588261
+            }
+        },
+        "Deep": {
+            "temperature": {
+                "mean": 2.157040885945145,
+                "std": 1.1966031667431716
+            },
+            "salinity": {
+                "mean": 34.69982947724816,
+                "std": 0.15573618991159557
+            },
+            "oxygen": {
+                "mean": 159.39476083014458,
+                "std": 64.37202362875514
+            }
+        }
+    },
+    "class_names": {
+        "0": "Not Suitable",
+        "1": "Moderate",
+        "2": "Suitable"
+    },
+    "moderate_threshold": 1.0,
+    "not_suitable_threshold": 3.0,
+    "missing_data_policy": "Unknown",
+    "reference_type": "Rule-based suitability proxy",
+    "independent_biological_validation": false
+}

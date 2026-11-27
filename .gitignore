@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+.marine_env/
+
+# Operating system files
+.DS_Store
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Large experimental assets
+/data/
+spark-events/
+screenshots/
+.ipynb_checkpoints/
+*.ipynb
+*.log

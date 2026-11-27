@@ -1,0 +1,22 @@
+{
+    "class_order": [
+        0,
+        1,
+        2
+    ],
+    "class_names": {
+        "0": "Not Suitable",
+        "1": "Moderate",
+        "2": "Suitable"
+    },
+    "epsilon": 1e-12,
+    "multinomial_calibrators": [
+        "lr",
+        "dt",
+        "rf",
+        "gbt"
+    ],
+    "svm_calibration": "OvR sigmoid normalization",
+    "calibration_records": 100088,
+    "calibration_class_weighting": false
+}

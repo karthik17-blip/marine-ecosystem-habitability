@@ -1,0 +1,2 @@
+Uncached_Aggregation_Seconds,Cached_Aggregation_Seconds,Cache_Preparation_Seconds,Caching_Speedup,Time_Improvement_Percent,Time_Saved_Per_Query_Seconds,Estimated_Break_Even_Queries
+0.4987961670012737,0.4481299159997434,1.9697742919997836,1.1130615234390184,10.157706565014756,0.05066625100153033,39
